@@ -1,6 +1,6 @@
 Instructional for Python Browse Files GUI
 
-Today you will learn to create a python GUI that browses for a file on your computer! This tool can be very helpful for larger python projects if you are tying to implement a file from your computer into your code. This instructional is meant for an intermediate level of python knowledge and should take about 7-8 minutes. Having Python IDLE downloaded on your computer is essential. This instructional is code heavy so I suggest you follow closely to the screenshots and visit the code base tab of this repository if you want to look at all of the base code. Lastly, in some of these step you can choose your own names or colors. I will let you know in each step when that is applicable.
+Today you will learn to create a python GUI that browses for a file on your computer! This tool can be very helpful for larger python projects if you are tying to implement a file from your computer into your code. This instructional is meant for an intermediate level of python knowledge and should take about 7-8 minutes. Having Python IDLE downloaded on your computer is essential. This instructional is code heavy so I suggest you follow closely to the screenshots and visit the code base tab of this repository if you want to look at all of the base code. Lastly, in some of these steps you can choose your own names or colors. I will let you know in each step when that is applicable.
 
 1. Open Python IDLE and start a new file
 
